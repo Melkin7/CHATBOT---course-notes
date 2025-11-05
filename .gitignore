@@ -1,0 +1,13 @@
+# Virtual Environment
+venv/
+.venv/
+
+# LlamaIndex Storage
+storage/
+
+# macOS system files
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
